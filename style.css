@@ -7,5 +7,5 @@
 
 /* Oyuncu Dosyası arka plan fotoğrafı */
 .profile-section{overflow:hidden;isolation:isolate}
-.profile-section:before{content:"";position:absolute;inset:0;z-index:-2;background:url("assets/bg.png") right center/cover no-repeat;filter:invert(1) grayscale(1);opacity:.22}
+.background:url("bg.png") right center/cover no-repeat
 .profile-section:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0b0b0bf0 0%,#0b0b0bb0 45%,#0b0b0b70 100%),linear-gradient(180deg,#0b0b0b 0%,transparent 20%,transparent 80%,#0b0b0b 100%)}
